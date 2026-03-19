@@ -1,10 +1,8 @@
 package com.github.aha.poc.junit5.params;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.junit.jupiter.api.condition.JRE.JAVA_17;
 
 import org.junit.jupiter.api.DisplayName;
-import org.junit.jupiter.api.condition.EnabledForJreRange;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.aggregator.ArgumentsAccessor;
 import org.junit.jupiter.params.provider.ArgumentsSource;
@@ -65,7 +63,6 @@ class SimpleParamTests {
 			Whiskey, 120
 			'Gin Fizz', 150
 			""")
-	@EnabledForJreRange(min = JAVA_17)
 	void csvSourceAsTextBlock(String key, int value) {
 		if (key.length() < 5) {
 			assertThat(value).isLessThan(100);
@@ -81,7 +78,6 @@ class SimpleParamTests {
 			Whiskey		, 120
 			'Gin Fizz'	, 150
 			""")
-	@EnabledForJreRange(min = JAVA_17)
 	void csvSourceAsTextBlockWithHeaders(String key, int value) {
 		if (key.length() < 5) {
 			assertThat(value).isLessThan(100);
