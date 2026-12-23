@@ -30,14 +30,14 @@
 		<maven-surefire-plugin.version>3.7.0</maven-surefire-plugin.version>
 		<maven-failsafe-plugin.version>3.7.0</maven-failsafe-plugin.version>
 		<build-helper-maven-plugin.version>3.6.1</build-helper-maven-plugin.version>
-		<asciidoctor-maven-plugin.verion>3.2.0</asciidoctor-maven-plugin.verion>
+		<asciidoctor-maven-plugin.verion>3.3.0</asciidoctor-maven-plugin.verion>
 
 		<!-- testing properties -->
 		<junit.jupiter.version>6.1.3</junit.jupiter.version>
-		<junit-platform-runner.version>1.14.4</junit-platform-runner.version>
-		<cucumber.version>7.34.3</cucumber.version>
+		<junit-platform-runner.version>1.14.5</junit-platform-runner.version>
+		<cucumber.version>8.1.0</cucumber.version>
 		<assertj.version>3.27.7</assertj.version>
-		<mockito.version>5.23.0</mockito.version>
+		<mockito.version>5.25.0</mockito.version>
 		<jsonassert.version>1.5.3</jsonassert.version>
 		<json-path.version>3.0.0</json-path.version>
 		<!-- specific logging properties -->
@@ -45,8 +45,8 @@
 		<logback.version>1.5.32</logback.version>
 		<!-- specific dependencies -->
 		<spring-boot.version>4.2.1</spring-boot.version>
-		<spring-cloud-contract.version>5.0.3</spring-cloud-contract.version>
-		<rest-assured.version>6.0.0</rest-assured.version>
+		<spring-cloud-contract.version>5.0.2</spring-cloud-contract.version>
+		<rest-assured.version>6.3.0</rest-assured.version>
 		<lombok.version>1.18.48</lombok.version>
 	</properties>
 
